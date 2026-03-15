@@ -1,0 +1,37 @@
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('activities')">Activities</button>
+<button onclick="showPage('progress')">Progress</button>
+</nav>
+
+<div id="home" class="page">
+
+<h1>Student Activity Tracker</h1>
+<p>Welcome! Track your learning activities easily.</p>
+
+</div>
+
+
+<div id="activities" class="page" style="display:none">
+
+<h2>Activities</h2>
+
+<input id="taskInput" placeholder="Enter activity">
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList"></ul>
+
+</div>
+
+
+<div id="progress" class="page" style="display:none">
+
+<h2>Progress</h2>
+
+<p id="progressText">0 out of 0 completed</p>
+
+<div class="progressBar">
+<div id="bar"></div>
+</div>
+
+</div>
